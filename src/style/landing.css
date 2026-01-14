@@ -1,0 +1,86 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color: white;
+}
+/* Media Query Mobile */
+@media (max-width: 480px) {
+  .content-1, .introduce{
+    font-size: 40px;
+  }
+  .content-1, .deskripsi-container{
+    font-size: 15px;
+  }
+  .deskripsi-container, .deskripsi-teks{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hotama-header{
+    display: flex;
+    align-items: center;
+  }
+  .hotama-header p{
+    font-size: 15px;
+  }
+
+  .hotama-header img{
+    width: 5rem;
+    height: 3rem;
+  }
+
+   .qoraa-header{
+    display: flex;
+    align-items: center;
+  }
+  .qoraa-header p{
+    font-size: 15px;
+  }
+
+  .qoraa-header img{
+    width: 5rem;
+    height: 3rem;
+  }
+
+  .qualityTitle{
+    font-size: 20px;
+    margin: 0px 10px;
+  }
+  .qualityContent p{
+    font-size: 15px;
+  }
+  .qualityContent-img{
+    width: 200px;
+    height: 200px;
+  }
+ 
+}
+
+/* Media Query Tablet */
+@media (min-width: 480px) and (max-width: 768px) {
+  .content-1, .introduce{
+    font-size: 50px;
+  }
+}
+
+/* Media Query Desktop */
+@media (min-width: 768px) {
+  .content-1, .introduce{
+    font-size: 74px;
+  }
+  .content-1, .deskripsi-introduce{
+    font-size: 20px;
+  }
+  .qualityTitle{
+    font-size: 32px;
+  }
+  .qualityContent{
+    width: 1040px;
+  }
+  .qualityContent p{
+    font-size: 24px;
+  }
+
+}
